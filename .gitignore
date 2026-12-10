@@ -1,0 +1,7 @@
+*.zip
+*.exe
+*.log
+workspace.json
+model-settings.json
+browser-profile/
+.env*

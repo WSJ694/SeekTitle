@@ -1,0 +1,11 @@
+name: 功能建议
+description: 分享希望增加的功能或改进
+title: "[建议] "
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: 使用场景与建议
+      description: 你遇到了什么困难，希望软件如何帮助你？
+    validations:
+      required: true

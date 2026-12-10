@@ -1,0 +1,31 @@
+name: 问题反馈
+description: 软件错误、界面异常或采集问题
+title: "[问题] "
+body:
+  - type: markdown
+    attributes:
+      value: "请勿上传 API Key、Cookie 或个人数据目录。截图请先遮盖隐私。"
+  - type: input
+    id: version
+    attributes:
+      label: 软件版本和 Windows 版本
+      placeholder: 例如 1.0.0 / Windows 11
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 从哪个按钮开始，输入了什么，随后发生了什么？
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 预期与实际结果
+    validations:
+      required: true
+  - type: textarea
+    id: attachment
+    attributes:
+      label: 截图或补充信息

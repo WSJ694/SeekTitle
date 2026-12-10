@@ -14,7 +14,7 @@ Windows 桌面工具 · 多关键词采集 · AI 需求分析 · 项目化标题
 
 ## 开始使用
 
-1. 打开上方下载页，下载 **搜索标题生成器-Windows.zip**。
+1. 打开上方下载页，下载 **SearchTitleGenerator-1.0.0-Windows-x64.zip**。
 2. 右键完整解压到一个文件夹，再运行 **搜索标题生成器.exe**。请保留旁边的 `_internal` 文件夹。
 3. 在“设置 → 连接与偏好”选择 AI 服务商，填写**你自己的 API Key**，并测试连接。
 4. 完成抖音网页登录；创建项目、设置固定话题后，输入关键词，点击“一键生成标题”。
@@ -44,7 +44,7 @@ Windows 桌面工具 · 多关键词采集 · AI 需求分析 · 项目化标题
 
 关闭软件，将新版完整解压后运行；本机项目和密钥保存在当前 Windows 账户的数据目录，不在解压目录中。更新前可备份 `%LOCALAPPDATA%\SoutiDesktop`，不要把这个目录分享给别人。
 
-每个正式版提供 `SHA256SUMS.txt` 与测试说明。PowerShell 中运行 `Get-FileHash .\搜索标题生成器-Windows.zip -Algorithm SHA256`，与下载页校验文件中的值比较。
+每个正式版提供 `SHA256SUMS.txt` 与测试说明。PowerShell 中运行 `Get-FileHash .\SearchTitleGenerator-1.0.0-Windows-x64.zip -Algorithm SHA256`，与下载页校验文件中的值比较。
 
 ## 反馈与支持
 

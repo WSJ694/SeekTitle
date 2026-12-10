@@ -1,9 +1,32 @@
-搜索标题生成器 1.0.0 首次正式发布。
+# SeekTitle 1.0.1 · 搜索标题生成器
 
-**下载下面的“SearchTitleGenerator-1.0.0-Windows-x64.zip”，完整解压后运行 EXE。请保留 `_internal` 文件夹。**
+**让每次创作，都有搜索流。**
 
-包含新版深浅色工作台、多关键词采集、需求分析、项目固定话题/禁用词、历史收藏及导出。发布包不含作者的 API Key、浏览器登录资料和个人项目，请填写自己的 Key。
+SeekTitle 是面向抖音内容创作者的 Windows 工具：输入主题关键词，采集同主题作品与评论中的搜索线索，用 AI 分析需求，再生成带五个话题的标题。支持多关键词依次处理、项目固定话题与禁用词、复制收藏和 TXT / CSV 导出。
 
-附件 `SHA256SUMS.txt` 用于校验下载完整性，`TEST_REPORT.md` 记录本版测试范围。
+![SeekTitle Windows 工作台](https://github.com/WSJ694/SeekTitle/raw/main/docs/images/workspace.png)
 
-反馈邮箱：262457917@qq.com，也可通过本仓库 Issues 反馈。
+## 下载和运行
+
+**[点击下载 Windows 64 位版 ZIP](https://github.com/WSJ694/SeekTitle/releases/download/v1.0.1/SeekTitle-1.0.1-Windows-x64.zip)**
+
+1. 下载下方 Assets 中的 **`SeekTitle-1.0.1-Windows-x64.zip`**。
+2. 右键 **全部解压缩**，进入解压后的文件夹。
+3. 双击 **搜索标题生成器.exe**，保留旁边的 `_internal` 文件夹。
+4. 在 **设置 → 连接与偏好** 中填写自己的 AI Key，测试连接。
+5. 设置项目和固定话题，输入关键词，点击 **一键生成标题**；首次需要本人登录抖音。
+
+适用 Windows 10/11 64 位，需要 Edge / WebView2。无需安装 Python 或 Node.js。`Source code` 是文档仓库包，请选择 Windows ZIP。每位用户使用自己的 AI Key，发布包不含作者的密钥、登录资料与个人项目。
+
+## 本版更新
+
+- 仓库更名 **SeekTitle**，主页增加软件介绍、实际截图和下载教程。
+- 修正正式程序内的 GitHub 更新地址，后续从新仓库检查更新。
+- Windows 应用名仍为“搜索标题生成器”，原有项目与本机加密设置继续保留。
+- **已使用 1.0.0 的用户请手动下载一次本版**，之后使用新地址检查更新。
+
+[完整使用指南](https://github.com/WSJ694/SeekTitle/blob/main/docs/使用指南.md) · [功能与更多截图](https://github.com/WSJ694/SeekTitle) · [测试报告](https://github.com/WSJ694/SeekTitle/blob/main/TEST_REPORT.md)
+
+附件 `SHA256SUMS.txt` 用于检查下载完整性，`TEST_REPORT.md` 记录已完成测试及实测限制。
+
+反馈邮箱：**262457917@qq.com**，也可通过仓库 Issues 或软件 **设置 → 问题反馈** 联系。

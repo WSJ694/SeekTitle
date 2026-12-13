@@ -1,4 +1,4 @@
-# SeekTitle 1.0.1 · 搜索标题生成器
+# SeekTitle 1.0.2 · 搜索标题生成器
 
 **让每次创作，都有搜索流。**
 
@@ -8,9 +8,9 @@ SeekTitle 是面向抖音内容创作者的 Windows 工具：输入主题关键�
 
 ## 下载和运行
 
-**[点击下载 Windows 64 位版 ZIP](https://github.com/WSJ694/SeekTitle/releases/download/v1.0.1/SeekTitle-1.0.1-Windows-x64.zip)**
+**[点击下载 Windows 64 位版 ZIP](https://github.com/WSJ694/SeekTitle/releases/download/v1.0.2/SeekTitle-1.0.2-Windows-x64.zip)**
 
-1. 下载下方 Assets 中的 **`SeekTitle-1.0.1-Windows-x64.zip`**。
+1. 下载下方 Assets 中的 **`SeekTitle-1.0.2-Windows-x64.zip`**。
 2. 右键 **全部解压缩**，进入解压后的文件夹。
 3. 双击 **搜索标题生成器.exe**，保留旁边的 `_internal` 文件夹。
 4. 在 **设置 → 连接与偏好** 中填写自己的 AI Key，测试连接。
@@ -20,10 +20,13 @@ SeekTitle 是面向抖音内容创作者的 Windows 工具：输入主题关键�
 
 ## 本版更新
 
-- 仓库更名 **SeekTitle**，主页增加软件介绍、实际截图和下载教程。
-- 修正正式程序内的 GitHub 更新地址，后续从新仓库检查更新。
-- Windows 应用名仍为“搜索标题生成器”，原有项目与本机加密设置继续保留。
-- **已使用 1.0.0 的用户请手动下载一次本版**，之后使用新地址检查更新。
+- 历史结果提供“退出历史，开始新创作”；清空工作台时保留历史、项目和收藏。
+- 话题组从正文后续行开始，不能占标题开头或第一行；固定话题仍连续并保持设置顺序。
+- 新项目不再预填豆包/即梦专属话题；升级时只清除与旧版示例完全相同的默认话题，用户修改过的话题及历史记录保留。
+- 生成前审核相关搜索词、评论蓝词、同行话题和 AI 导语，排除旁支任务与设备类别错配，原始采集材料仍保留查看。
+- 复用本轮研究时复用主题及候选词相同的审核记录；关键词或候选变化后重新审核。
+- Windows 应用名仍为“搜索标题生成器”；项目、历史与本机加密设置继续保留。
+- 1.0.1 用户可用软件内更新检查获取本版；旧版本按其发布说明升级。
 
 [完整使用指南](https://github.com/WSJ694/SeekTitle/blob/main/docs/使用指南.md) · [功能与更多截图](https://github.com/WSJ694/SeekTitle) · [测试报告](https://github.com/WSJ694/SeekTitle/blob/main/TEST_REPORT.md)
 

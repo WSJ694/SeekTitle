@@ -1,1 +1,1 @@
-ed801114288050acf8ce2ae58f0ae0db1571b31b84024921400ef687530dd610  SeekTitle-1.0.1-Windows-x64.zip
+1fb599e8b7912fa5ea3ef17ebfb72f45dd0a300ec1f7d62036121a35d9dd9ed3  SeekTitle-1.0.2-Windows-x64.zip
